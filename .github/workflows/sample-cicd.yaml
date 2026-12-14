@@ -49,5 +49,5 @@ jobs:
       run: |
         aws ssm send-command \
           --document-name "AWS-RunShellScript" \
-          --targets "Key=instanceIds,Values=<instance-id>" \
+          --targets "Key=instanceIds,Values= i-0289fa1e0fec0f675" \
           --parameters 'commands=["echo \"Hello, world!\" > /hello.txt"]'
