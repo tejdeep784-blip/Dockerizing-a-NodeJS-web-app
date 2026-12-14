@@ -26,6 +26,6 @@ jobs:
 
     - name: build and push to ECR
       run: |
-        docker build -t Docker file .
+        docker build -f Dockerfile -t docker-project .
         docker tag docker-project:latest 845447182913.dkr.ecr.us-west-1.amazonaws.com/docker-project:latest
         docker push 845447182913.dkr.ecr.us-west-1.amazonaws.com/docker-project:latest
